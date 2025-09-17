@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Detector</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d1117;
+      color: #f0f6fc;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      background: #0d1117;
+    }
+
+    header img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      margin-right: 20px;
+    }
+
+    .url-section {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+    }
+
+    input[type="text"] {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 12px 20px;
+      background: #00ff88;
+      border: none;
+      border-radius: 8px;
+      color: #0d1117;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #00cc6a;
+    }
+
+     .info-btn {
+      font-size: 26px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: #f0f6fc;
+      margin-left: 15px;
+    }
+
+
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #161b22;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #00ff88;
+    }
+
+    .log {
+      margin-top: 20px;
+      background: #0d1117;
+      padding: 15px;
+      border-radius: 8px;
+      font-family: monospace;
+      color: #9be9a8;
+    }
+    .about-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .about-content {
+      background: #161b22;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 600px;
+      text-align: center;
+      color: #f0f6fc;
+      box-shadow: 0 0 15px rgba(0, 255, 136, 0.3);
+    }
+
+    .about-content h2 {
+      margin-top: 0;
+      color: #00ff88;
+    }
+
+    .close-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #ff5555;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .close-btn:hover {
+      background: #cc4444;
+    }
+
+    
+
+
+
+
+  </style>
+</head>
+<body>
+  <body>
+
+
+
+  <header>
+    <img src="team-logo.png" alt="Team Logo">
+    <div class="url-section">
+      <input type="text" placeholder="Enter the URL (e.g. http://example.com)">
+      <button>Analyze</button>
+    </div>
+    <button class="info-btn" onclick="openAbout()">☰</button>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Phishing Detector</h2>
+      <p>Check the URL above.</p>
+      
+      <div class="log">
+       <br>
+        ------------------------------<br>
+        No entries yet.
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="about-modal" id="aboutModal">
+    <div class="about-content">
+      <h2>About This Site</h2>
+      <p>This Phishing Website Detector helps you quickly check whether a site is safe or suspicious by analyzing the entered URL.  
+      It demonstrates logging results using blockchain concepts for transparency.</p>
+      <button class="close-btn" onclick="closeAbout()">Close</button>
+    </div>
+  </div>
+
+   <script>
+    function openAbout() {
+      document.getElementById("aboutModal").style.display = "flex";
+    }
+
+    function closeAbout() {
+      document.getElementById("aboutModal").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
