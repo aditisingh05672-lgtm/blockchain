@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PYRITE - Phishing Detector</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0d1117;
+      color: #e6edf3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .logo {
+      font-size: 40px;
+      font-weight: bold;
+      color: #00cc66;
+      margin-bottom: 5px;
+    }
+    .tagline {
+      font-size: 18px;
+      margin-bottom: 30px;
+      color: #aaa;
+    }
+    .signin-card {
+      background: #161b22;
+      padding: 30px;
+      border-radius: 10px;
+      width: 350px;
+      box-shadow: 0 0 15px rgba(0, 255, 128, 0.2);
+    }
+    .signin-card h2 {
+      color: #00ff80;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .signin-card p {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .signin-card p a {
+      color: #00ff80;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .form-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 14px;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #00ff80;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+    .form-group input:focus {
+      outline: none;
+      border-color: #00cc66;
+    }
+    .options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .options label {
+      font-size: 14px;
+    }
+    .options a {
+      font-size: 14px;
+      color: #00ff80;
+      text-decoration: none;
+    }
+    .signin-btn {
+      width: 100%;
+      background: #00ff80;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #0d1117;
+      font-size: 16px;
+    }
+    .signin-btn:hover {
+      background: #00cc66;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">PYRITE</div>
+  <div class="tagline">Your Phishing Website Detector</div>
+
+  <div class="signin-card">
+    <h2>SIGN-IN</h2>
+    <p>Not registered yet? <a href="#">SIGN-UP</a></p>
+    <form>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+      </div>
+      <div class="options">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="#">Forgot password?</a>
+      </div>
+      <button type="submit" class="signin-btn">Sign In</button>
+    </form>
+
+    
+<div style="text-align: center; margin-top: 15px;">
+  <button type="button" onclick="window.location.href='index.html'" 
+          style="background: transparent; border: none; color: #00ff99; cursor: pointer; font-size: 14px;">
+    Skip Login
+  </button>
+</div>
+
+  </div>
+</body>
+</html>
+*
